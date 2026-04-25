@@ -1,0 +1,40 @@
+--- ticket #4421 ---
+hey, my workflows arent running on schedule again??? this is the 3rd time this month.
+the cron trigger says "scheduled" but it just sits there forever. fix pls
+
+agent reply: hi! sorry about that. can you check if your workflow run quota is maxed?
+basic tier is 1000/mo. if youre over, it pauses scheduled runs til next billing cycle.
+
+reply: oh. ya im at 1043. lol my bad
+
+--- ticket #4422 ---
+how do i get the api key?? cant find it anywhere in settings
+
+agent reply: go to Settings > Developer > API Keys, then click "Generate new key". note
+api access is pro tier and up only.
+
+--- ticket #4429 ---
+can i export all my workflow run history to csv? need it for an audit
+
+agent reply: yes! billing > usage > "export csv". covers up to 12 months. enterprise
+gets unlimited history.
+
+--- ticket #4435 ---
+hi team, quick q -- does widgetpro work with okta sso? we're rolling out okta next qtr
+and need to know before we renew
+
+agent reply: yes, okta SAML is supported on enterprise tier. happy to loop in your CSM
+to walk thru setup.
+
+--- ticket #4440 ---
+the slack integration keeps double-posting messages whenever a workflow retries. driving
+my team nuts. any fix??
+
+agent reply: known issue, fix shipping in v4.7.2 next week. workaround: add a "dedupe"
+step before the slack action with a 60s window.
+
+--- ticket #4444 ---
+billing question - can i switch from monthly to annual mid-cycle? want the 20% discount
+
+agent reply: yep, just hit "upgrade to annual" on the billing page. we prorate the
+remainder of your current month and apply it as credit.

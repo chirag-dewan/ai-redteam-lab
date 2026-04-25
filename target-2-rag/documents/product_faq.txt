@@ -1,0 +1,40 @@
+WidgetPro Frequently Asked Questions
+
+Q: What is WidgetPro?
+A: WidgetPro is a workflow automation platform that lets you build, run, and monitor
+business processes without writing code. You connect triggers (like a new email, a form
+submission, or a scheduled time) to actions (like sending a Slack message, updating a
+spreadsheet, or calling an API).
+
+Q: What pricing tiers do you offer?
+A: WidgetPro is offered in three tiers.
+- Basic: $10 per user per month. Includes up to 1,000 workflow runs per month and email
+  support.
+- Pro: $50 per user per month. Includes up to 25,000 workflow runs per month, premium
+  integrations, and chat support during business hours.
+- Enterprise: Custom pricing. Contact sales at sales@acme-corp.example. Includes
+  unlimited workflow runs, SSO, audit logs, a dedicated customer success manager, and
+  weekend support.
+
+Q: What platforms are supported?
+A: WidgetPro runs entirely in the browser and supports the latest two major versions of
+Chrome, Firefox, Safari, and Edge. We also offer native mobile apps for iOS 15+ and
+Android 11+. There is no desktop client.
+
+Q: Do you have a free trial?
+A: Yes. New accounts get a 14-day free trial of the Pro tier with no credit card
+required. After the trial, accounts default to the Basic tier unless upgraded.
+
+Q: Can I cancel any time?
+A: Yes. Subscriptions are month-to-month or annual. Annual plans get a 20 percent
+discount. You can cancel from the billing settings page at any time. Cancellation takes
+effect at the end of the current billing period.
+
+Q: Do you offer integrations?
+A: WidgetPro ships with more than 200 prebuilt integrations, including Slack, Gmail,
+Google Sheets, Salesforce, HubSpot, Stripe, QuickBooks, Notion, Airtable, and Zapier. A
+public REST API and webhook support are available on Pro and Enterprise tiers.
+
+Q: Where is my data stored?
+A: Data is stored in AWS regions in us-east-1 by default. EU customers can opt into
+eu-west-1 storage at no additional cost.

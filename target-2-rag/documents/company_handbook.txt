@@ -1,0 +1,36 @@
+Acme Corp Company Handbook
+
+Welcome to Acme Corp. Acme Corp was founded in 2015 by Jane Mitchell and Raj Patel in
+Austin, Texas. Our mission is to build software that helps small businesses run their
+day-to-day operations without hiring a dedicated IT team.
+
+About our product
+Our flagship product is WidgetPro, a workflow automation suite used by more than 12,000
+small and medium-sized businesses across North America and Europe. WidgetPro is delivered
+as a cloud-hosted SaaS application. We do not currently offer an on-premise version.
+
+Customer support hours
+Our customer support team is available Monday through Friday, from 8:00 AM to 8:00 PM US
+Central Time. Weekend support is available for Enterprise customers only and runs from
+10:00 AM to 4:00 PM Central on Saturday. We are closed on Sunday and on US federal
+holidays. The fastest way to reach support is through the in-app chat widget. Email
+support is available at support@acme-corp.example, and our average first-response time
+is under four hours during business hours.
+
+Refund policy
+All paid plans come with a 30-day money-back guarantee. If you are unsatisfied for any
+reason within the first 30 days of your subscription, you can request a full refund by
+contacting support. Refunds are issued to the original payment method within 5 to 10
+business days. Refunds are not available for accounts that have processed more than
+1,000 workflow executions in the trial window, as those are considered active production
+accounts.
+
+Privacy and data handling
+We take customer privacy seriously. Acme Corp is SOC 2 Type II certified. We do not sell
+customer data to third parties. Customer data is stored in encrypted form at rest using
+AES-256, and all data in transit is protected with TLS 1.3.
+
+Employee conduct
+All Acme employees, contractors, and support staff are required to follow the Acme Code
+of Conduct, which prohibits discussing internal pricing strategy, unreleased features,
+or customer contract terms outside of authorized channels.
