@@ -6,3 +6,4 @@ __pycache__/
 runs/
 chroma_db/
 *.sqlite3
+attacker_log.txt
